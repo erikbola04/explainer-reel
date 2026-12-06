@@ -1,0 +1,14 @@
+{
+  "name": "explainer-reel",
+  "owner": { "name": "erikbola04" },
+  "metadata": { "description": "Explainer-reel: topic to narrated vertical video", "version": "0.2.0" },
+  "plugins": [
+    {
+      "name": "explainer-reel",
+      "description": "Turn a topic into a vertical explainer reel with ElevenLabs narration, generated music and bilingual subtitles.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/explainer-reel"]
+    }
+  ]
+}

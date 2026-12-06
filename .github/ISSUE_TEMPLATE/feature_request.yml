@@ -1,0 +1,6 @@
+name: Idea
+description: A new scene type, figure, language option or workflow improvement
+body:
+  - type: textarea
+    attributes: { label: What would you like to make that you can't today? }
+    validations: { required: true }

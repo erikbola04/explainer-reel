@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="820" viewBox="0 0 760 820">
+<defs>
+<linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2A33A" stop-opacity="0.5"/><stop offset="1" stop-color="#F2A33A" stop-opacity="0"/></linearGradient>
+<linearGradient id="cone2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EBDD" stop-opacity="0.22"/><stop offset="1" stop-color="#F4EBDD" stop-opacity="0"/></linearGradient>
+</defs>
+<polygon points="380,170 110,704 650,704" fill="url(#cone)"/>
+<polygon points="650,250 570,704 730,704" fill="url(#cone2)"/>
+<line x1="380" y1="0" x2="380" y2="124" stroke="#B9AD9C" stroke-width="4"/>
+<path d="M298 172 L328 118 H432 L462 172 Z" fill="#F2A33A"/>
+<ellipse cx="380" cy="174" rx="48" ry="9" fill="#FFE3A8"/>
+<rect x="0" y="702" width="760" height="4" fill="#2C251F"/>
+<rect x="206" y="590" width="16" height="112" fill="#8A6B4A"/>
+<rect x="538" y="590" width="16" height="112" fill="#8A6B4A"/>
+<rect x="170" y="564" width="420" height="28" rx="9" fill="#F4EBDD"/>
+<rect x="212" y="386" width="96" height="190" rx="26" fill="#3B3128"/>
+<circle cx="260" cy="418" r="40" fill="#D2A37F"/>
+<path d="M200 566 Q200 462 260 462 Q320 462 320 566 Z" fill="#5A7FB0"/>
+<rect x="452" y="386" width="96" height="190" rx="26" fill="#3B3128"/>
+<circle cx="500" cy="418" r="40" fill="#9A5B45"/>
+<path d="M440 566 Q440 462 500 462 Q560 462 560 566 Z" fill="#C86A52"/>
+<ellipse cx="300" cy="556" rx="42" ry="9" fill="#E7DCCB"/>
+<ellipse cx="300" cy="551" rx="30" ry="7" fill="#F2A33A"/>
+<ellipse cx="380" cy="556" rx="38" ry="8" fill="#E7DCCB"/>
+<ellipse cx="380" cy="551" rx="26" ry="6" fill="#5FC2B0"/>
+<ellipse cx="462" cy="556" rx="38" ry="8" fill="#E7DCCB"/>
+<ellipse cx="462" cy="551" rx="26" ry="6" fill="#E0745A"/>
+<ellipse cx="650" cy="706" rx="74" ry="12" fill="#F2A33A" fill-opacity="0.3"/>
+<path d="M610 704 V540 Q610 486 650 486 Q690 486 690 540 V704 Z" fill="#E8DCC8"/>
+<path d="M630 560 L650 540 L670 560 V704 H630 Z" fill="#14110F" fill-opacity="0.82"/>
+<circle cx="650" cy="446" r="36" fill="#D2A37F"/>
+<polygon points="628,498 650,510 672,498 672,520 650,510 628,520" fill="#F2A33A"/>
+<rect x="676" y="560" width="50" height="68" rx="8" fill="#14110F" stroke="#F2A33A" stroke-width="5"/>
+<rect x="686" y="574" width="30" height="8" rx="3" fill="#F2A33A"/>
+<rect x="686" y="590" width="30" height="8" rx="3" fill="#F4EBDD" fill-opacity="0.7"/>
+<rect x="686" y="606" width="30" height="8" rx="3" fill="#F4EBDD" fill-opacity="0.7"/>
+</svg>

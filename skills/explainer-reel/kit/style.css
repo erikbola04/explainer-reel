@@ -1,0 +1,61 @@
+@import url("fonts/fonts.css");
+/* explainer-reel design system: 1080x1920 vertical, warm "evening lamp-lit" look.
+   Palette and fonts come from the original reel's slide deck. See reference/style-guide.md */
+:root {
+  --bg: #14110f;          /* page background (outer) */
+  --glow: #3a2a17;        /* radial glow in the centre */
+  --cream: #f4ebdd;       /* plates, receipts, speech bubble */
+  --text: #f0eae1;        /* main text on dark */
+  --muted: #b0a69a;       /* sub-label, secondary text */
+  --orange: #f2a33a;      /* accent: keywords, arrows, progress, key figure */
+  --teal: #5fc2b0;        /* accent 2: vectors, "technical" words, success */
+  --red: #d9534f;         /* rejected / wrong */
+  --card: #2a221b;        /* cards, table rows */
+  --card-edge: #3a2e22;
+  --serif: 'Fraunces', 'DM Serif Display', Georgia, serif;
+  --sans: 'DM Sans', 'Segoe UI', Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Cascadia Mono', Consolas, monospace;
+}
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#stage {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden; color: var(--text);
+  font-family: var(--sans);
+  background: radial-gradient(circle at 50% 42%, var(--glow) 0%, var(--bg) 72%);
+}
+
+/* ---- chrome: progress bar, eyebrow, sub-label ---- */
+.progress { position: absolute; left: 81px; right: 80px; top: 98px; height: 4px; background: var(--card-edge); border-radius: 2px; }
+.progress i { display: block; height: 100%; width: 0; background: var(--orange); border-radius: 2px; }
+.eyebrow { position: absolute; left: 81px; top: 134px; font: 700 26px/34px var(--sans); letter-spacing: .17em; text-transform: uppercase; color: var(--orange); white-space: nowrap; }
+.sublabel { position: absolute; left: 81px; top: 188px; font: 500 28px/36px var(--sans); color: var(--muted); }
+
+/* ---- scenes: one <section class="scene" data-scene="id"> per scene, stage area y 250..1290 ---- */
+.scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1300px; opacity: 0; }
+[data-at] { opacity: 0; }
+
+/* ---- type ---- */
+.display { font: 600 124px/1.0 var(--serif); font-variation-settings: "opsz" 144; letter-spacing: -.01em; color: var(--text); }
+.display em { font-style: normal; color: var(--orange); }
+.title2 { font: 600 96px/1.0 var(--serif); font-variation-settings: "opsz" 144; color: var(--text); }
+.lede { font: 400 38px/1.3 var(--sans); color: var(--text); opacity: .9; }
+.mono { font-family: var(--mono); font-weight: 500; }
+.o { color: var(--orange); } .t { color: var(--teal); } .r { color: var(--red); }
+
+/* ---- components ---- */
+.card { background: var(--card); border: 2px solid var(--card-edge); border-radius: 22px; }
+.pill { display: inline-block; padding: 10px 26px; border-radius: 40px; font: 600 28px/1.2 var(--sans); background: var(--orange); color: #1a1208; }
+.chip { display: inline-block; padding: 8px 20px; border-radius: 12px; font: 500 28px/1.2 var(--mono); background: var(--teal); color: #0c2a25; }
+.bubble { position: absolute; background: var(--cream); color: #17120d; border-radius: 40px; padding: 26px 44px; font: 600 40px/1.15 var(--sans); }
+.tag { display: inline-block; padding: 8px 22px; border: 2px solid var(--orange); border-radius: 14px; font: 500 30px/1.2 var(--mono); color: var(--text); }
+.row { display: flex; align-items: center; gap: 24px; height: 100px; padding: 0 34px; margin-bottom: 14px; }
+.row img { width: 60px; height: 60px; }
+.row b { font: 600 38px var(--sans); flex: 1; }
+.row span { font: 500 38px var(--mono); color: var(--muted); }
+img.fig { position: absolute; display: block; }
+
+/* ---- captions: white pop-in text block under the stage (y ~1300..1490) ---- */
+.cap { position: absolute; left: 90px; right: 90px; top: 1300px; height: 190px; display: flex; align-items: center; justify-content: center; text-align: center;
+       font: 600 66px/1.1 var(--sans); color: var(--text); opacity: 0; }
+.cap .o { color: var(--orange); } .cap .t { color: var(--teal); }
+/* the burned-in bottom subtitles (other language, black box) are drawn by ffmpeg at y ~1500..1690: keep that band free */

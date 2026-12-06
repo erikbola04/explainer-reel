@@ -1,0 +1,60 @@
+{
+  "title": "Your reel title",
+  "fps": 30,
+  "duration": 26,
+
+  "header": { "en": "Your topic here", "es": "Tu tema aquí" },
+
+  "voices": {
+    "en": { "id": "REPLACE_WITH_VOICE_ID", "name": "an English voice from `reel.py voices --lang en`", "speed": 1.0 },
+    "es": { "id": "REPLACE_WITH_VOICE_ID", "name": "a Spanish voice from `reel.py voices --lang es`", "speed": 1.05 }
+  },
+  "music": { "prompt": "Soft warm instrumental ambient bed, gentle pads and felt piano, slow tempo, friendly and modern" },
+  "music_gain": 1.0,
+
+  "targets": [
+    { "lang": "en", "subs": "es" }
+  ],
+
+  "scenes": [
+    { "id": "hook",    "start": 0.0,  "end": 3.6 },
+    { "id": "concept", "start": 3.6,  "end": 9.2,  "label": { "en": "The idea", "es": "La idea" } },
+    { "id": "compare", "start": 9.2,  "end": 15.4, "label": { "en": "Before and after", "es": "Antes y después" } },
+    { "id": "steps",   "start": 15.4, "end": 21.4, "label": { "en": "How it works", "es": "Cómo funciona" } },
+    { "id": "end",     "start": 21.4, "end": 26.0 }
+  ],
+
+  "narration": [
+    { "start": 0.3,  "end": 3.4,  "text": { "en": "A hook that asks the question your audience has.", "es": "Un gancho que plantea la pregunta de tu audiencia." } },
+    { "start": 3.9,  "end": 9.0,  "text": { "en": "Then one simple idea, explained with an everyday example.", "es": "Luego una idea sencilla, explicada con un ejemplo cotidiano." } },
+    { "start": 9.5,  "end": 15.2, "text": { "en": "Show what goes wrong without it, and what changes with it.", "es": "Muestra qué falla sin ella y qué cambia con ella." } },
+    { "start": 15.7, "end": 21.2, "text": { "en": "Walk through the mechanism in three short steps.", "es": "Recorre el mecanismo en tres pasos cortos." } },
+    { "start": 21.7, "end": 25.6, "text": { "en": "Say what it does, and where to try it.", "es": "Di qué hace y dónde probarlo." } }
+  ],
+
+  "captions": [
+    { "start": 3.9,  "end": 9.0,  "lines": { "en": ["One simple *idea*"], "es": ["Una *idea* sencilla"] } },
+    { "start": 9.5,  "end": 15.2, "lines": { "en": ["Without it", "with it: *better*"], "es": ["Sin ella", "con ella: *mejor*"] } },
+    { "start": 15.7, "end": 21.2, "lines": { "en": ["Three *steps*"], "es": ["Tres *pasos*"] } },
+    { "start": 21.7, "end": 25.6, "lines": { "en": ["Try it: ~link in the post~"], "es": ["Pruébalo: ~enlace en el post~"] } }
+  ],
+
+  "strings": {
+    "h1":      { "en": "What does", "es": "¿Qué hace" },
+    "h2":      { "en": "your topic", "es": "tu tema" },
+    "h3":      { "en": "do?", "es": "exactamente?" },
+    "c_title": { "en": "The core idea in one line", "es": "La idea central en una línea" },
+    "c_sub":   { "en": "One sentence that a newcomer understands.", "es": "Una frase que entiende cualquiera." },
+    "bad":     { "en": "Without", "es": "Sin" },
+    "bad_t":   { "en": "The problem, in a few words", "es": "El problema, en pocas palabras" },
+    "good":    { "en": "With", "es": "Con" },
+    "good_t":  { "en": "The improvement, in a few words", "es": "La mejora, en pocas palabras" },
+    "s1":      { "en": "First step", "es": "Primer paso" },
+    "s2":      { "en": "Second step", "es": "Segundo paso" },
+    "s3":      { "en": "Third step", "es": "Tercer paso" },
+    "e1":      { "en": "Your topic,", "es": "Tu tema," },
+    "e2":      { "en": "in one line.", "es": "en una línea." },
+    "esub":    { "en": "One sentence saying what it is and who it is for.", "es": "Una frase que diga qué es y para quién." },
+    "cta":     { "en": "Try it", "es": "Pruébalo" }
+  }
+}

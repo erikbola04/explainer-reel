@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<defs><linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2A33A" stop-opacity="0.5"/><stop offset="1" stop-color="#F2A33A" stop-opacity="0"/></linearGradient>
+<radialGradient id="pool"><stop offset="0" stop-color="#F2A33A" stop-opacity="0.38"/><stop offset="1" stop-color="#F2A33A" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="500" cy="488" rx="470" ry="48" fill="url(#pool)"/>
+<ellipse cx="500" cy="490" rx="270" ry="18" fill="#000" opacity="0.32"/>
+<rect x="276" y="246" width="118" height="160" rx="20" fill="#3B3128"/><rect x="284" y="400" width="12" height="88" rx="4" fill="#2A221B"/><rect x="374" y="400" width="12" height="88" rx="4" fill="#2A221B"/>
+<rect x="606" y="246" width="118" height="160" rx="20" fill="#3B3128"/><rect x="614" y="400" width="12" height="88" rx="4" fill="#2A221B"/><rect x="704" y="400" width="12" height="88" rx="4" fill="#2A221B"/>
+<rect x="318" y="352" width="22" height="120" rx="9" fill="#232834"/><rect x="348" y="352" width="22" height="120" rx="9" fill="#232834"/>
+<ellipse cx="344" cy="474" rx="19" ry="7" fill="#0E0B09"/><ellipse cx="374" cy="474" rx="19" ry="7" fill="#0E0B09"/>
+<rect x="640" y="352" width="22" height="120" rx="9" fill="#2B2520"/><rect x="670" y="352" width="22" height="120" rx="9" fill="#2B2520"/>
+<ellipse cx="656" cy="474" rx="19" ry="7" fill="#0E0B09"/><ellipse cx="686" cy="474" rx="19" ry="7" fill="#0E0B09"/>
+<path d="M290 346Q290 258 335 258Q380 258 380 346Z" fill="#5A7FB0"/><circle cx="335" cy="226" r="32" fill="#D2A37F"/><path d="M303 222Q303 188 335 188Q367 188 367 222Q350 206 335 208Q320 206 303 222Z" fill="#3B2B22"/>
+<path d="M620 346Q620 258 665 258Q710 258 710 346Z" fill="#C86A52"/><circle cx="665" cy="226" r="32" fill="#9A5B45"/><path d="M633 222Q633 188 665 188Q697 188 697 222Q680 206 665 208Q650 206 633 222Z" fill="#241913"/>
+<rect x="492" y="356" width="16" height="120" fill="#8A6B4A"/><ellipse cx="500" cy="478" rx="72" ry="14" fill="#6E563B"/>
+<ellipse cx="500" cy="352" rx="204" ry="40" fill="#D8C9AF"/><ellipse cx="500" cy="341" rx="204" ry="40" fill="#F0E4D0"/>
+<ellipse cx="500" cy="341" rx="150" ry="26" fill="url(#pool)"/>
+<ellipse cx="376" cy="330" rx="17" ry="8" fill="#D2A37F"/><ellipse cx="624" cy="330" rx="17" ry="8" fill="#9A5B45"/>
+<polygon points="474,100 526,100 720,338 280,338" fill="url(#cone)"/>
+<line x1="500" y1="0" x2="500" y2="64" stroke="#B9AD9C" stroke-width="4"/>
+<path d="M440 100L468 62H532L560 100Z" fill="#F2A33A"/><ellipse cx="500" cy="101" rx="42" ry="8" fill="#FFE3A8"/>
+</svg>

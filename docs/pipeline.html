@@ -1,0 +1,101 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..650&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--paper:#f5f0e6;--ink:#1d1812;--mute:#6f665a;--line:#cfc6b6;--card:#fbf8f1;--or:#c9701a;--teal:#2f7f72;}
+*{box-sizing:border-box;margin:0}
+body{width:1600px;height:900px;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;position:relative;overflow:hidden}
+h1{position:absolute;left:64px;top:46px;font:600 40px/1.1 Fraunces,serif;font-variation-settings:"opsz" 144;letter-spacing:-.01em}
+.sub{position:absolute;left:66px;top:100px;font:400 15px 'JetBrains Mono',monospace;color:var(--mute);letter-spacing:.02em}
+.lane{position:absolute;left:64px;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.lane b{color:var(--or);font-weight:500}
+.rule{position:absolute;left:64px;right:64px;height:1px;background:var(--line)}
+.card{position:absolute;background:var(--card);border:1.5px solid var(--ink);border-radius:6px;padding:16px 18px 14px;width:268px;height:150px}
+.card .n{font:500 13px 'JetBrains Mono',monospace;color:var(--mute)}
+.card h3{font:600 22px/1.15 'DM Sans',sans-serif;margin:6px 0 7px}
+.card p{font:400 15px/1.35 'DM Sans',sans-serif;color:#40382e}
+.card code{font:500 13px 'JetBrains Mono',monospace;background:#ece5d6;padding:1px 5px;border-radius:3px}
+.you{position:absolute;right:-1.5px;top:-13px;background:var(--or);color:#fff;font:600 12px 'DM Sans';letter-spacing:.04em;padding:3px 10px 4px;border-radius:3px}
+svg{position:absolute;left:0;top:0;pointer-events:none}
+.svc{position:absolute;border:1.5px solid var(--ink);border-radius:6px;background:var(--card);padding:14px 16px;width:250px;height:142px}
+.svc h4{font:600 18px 'DM Sans';margin-bottom:5px}
+.svc p{font:400 14px/1.35 'DM Sans';color:#40382e}
+.svc .tag{font:500 12px 'JetBrains Mono';color:var(--teal);margin-bottom:6px;letter-spacing:.04em}
+.svc .tag.l{color:var(--mute)}
+.setup{position:absolute;left:64px;top:152px;width:300px;border:1.5px dashed var(--mute);border-radius:6px;padding:14px 16px;height:150px}
+.setup h3{font:600 17px 'DM Sans';margin:3px 0 6px}
+.setup p{font:400 14.5px/1.4 'DM Sans';color:#40382e}
+.setup .n{font:500 13px 'JetBrains Mono';color:var(--mute)}
+.setup code{font:500 13px 'JetBrains Mono';background:#ece5d6;padding:1px 5px;border-radius:3px}
+.phone{position:absolute;width:184px;height:326px;border:1.5px solid var(--ink);border-radius:14px;overflow:hidden;background:#000}
+.phone img{width:100%;height:100%;object-fit:cover;display:block}
+.cap{position:absolute;font:500 13px 'JetBrains Mono';color:var(--mute);width:200px;line-height:1.4}
+.cap b{color:var(--ink);font-weight:500}
+</style></head><body>
+<h1>From a topic to a finished reel</h1>
+<div class="sub">explainer-reel · a Claude skill · 1080×1920 mp4 + subtitles, any language pair</div>
+
+<!-- one-time setup -->
+<div class="lane" style="top:132px">One time</div>
+<div class="setup" style="top:158px"><div class="n">00</div><h3>Setup check</h3><p><code>reel.py doctor</code> verifies Chrome, ffmpeg and your ElevenLabs key. No key? <code>reel.py key</code> stores it (hidden input).</p></div>
+
+<!-- PLAN row -->
+<div class="lane" style="left:430px;top:132px">Plan <b>· nothing is billed yet</b></div>
+<div class="card" style="left:430px;top:158px"><div class="n">01</div><h3>Brief</h3><p>Goal, audience, spoken language, subtitle language.</p></div>
+<div class="card" style="left:758px;top:158px"><span class="you">YOU APPROVE</span><div class="n">02</div><h3>Script</h3><p>8–12 narration lines with timings, 3–6 captions.</p></div>
+<div class="card" style="left:1086px;top:158px"><span class="you">YOU PICK</span><div class="n">03</div><h3>Voices</h3><p>Candidates per language, one sample line to audition.</p></div>
+
+<div class="rule" style="top:352px"></div>
+
+<!-- MAKE row -->
+<div class="lane" style="top:374px">Make</div>
+<div class="card" style="left:64px;top:402px"><div class="n">04</div><h3>Design</h3><p>Starts from the blank template: reel.json + <code>scene.html</code>, figures from the library.</p></div>
+<div class="card" style="left:392px;top:402px"><div class="n">05</div><h3>Preview</h3><p>Stills of key frames in each language. Overlaps get fixed here, not after rendering.</p></div>
+<div class="card" style="left:720px;top:402px;border-width:2.5px"><div class="n">06</div><h3>Build</h3><p>Narrate, compose music, render frames, mix, burn subtitles. Detail below.</p></div>
+<div class="card" style="left:1048px;top:402px"><div class="n">07</div><h3>Check</h3><p>Frame strip, loudness, timing report. Edit one line, only that line is redone.</p></div>
+
+<!-- BUILD detail -->
+<div class="lane" style="left:1180px;top:640px;line-height:1.6">Inside 06 Build<br><b style="color:var(--mute)">services in teal<br>run at ElevenLabs,<br>the rest locally</b></div>
+<div class="svc" style="left:64px;top:632px"><div class="tag">ELEVENLABS · TEXT TO SPEECH</div><h4>Narrate</h4><p>One clip per line, cached by text + voice. Fit report vs. each time slot.</p></div>
+<div class="svc" style="left:344px;top:632px"><div class="tag">ELEVENLABS · MUSIC</div><h4>Compose music</h4><p>Instrumental bed written from the topic’s mood. Generated once, then cached.</p></div>
+<div class="svc" style="left:624px;top:632px"><div class="tag l">HEADLESS CHROME</div><h4>Render</h4><p>The scene page is seeked frame by frame, so every frame is exact.</p></div>
+<div class="svc" style="left:904px;top:632px"><div class="tag l">FFMPEG</div><h4>Mix and burn</h4><p>Voice + music to −14 LUFS, subtitles in the second language.</p></div>
+
+<!-- outputs -->
+<div class="phone" style="left:1250px;top:150px;display:none"></div>
+<div class="phone" style="left:1196px;top:576px;display:none"></div>
+
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" stroke="#1d1812" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- setup -> brief -->
+  <path d="M364 233 H424"/><path d="M416 227 L424 233 L416 239"/>
+  <!-- brief -> script -> voices -->
+  <path d="M698 233 H752"/><path d="M744 227 L752 233 L744 239"/>
+  <path d="M1026 233 H1080"/><path d="M1072 227 L1080 233 L1072 239"/>
+  <!-- voices -> design: elbow down and back left -->
+  <path d="M1220 308 V330 H36 V477 H58"/><path d="M50 471 L58 477 L50 483"/>
+  <!-- design -> preview -> build -> check -->
+  <path d="M332 477 H386"/><path d="M378 471 L386 477 L378 483"/>
+  <path d="M660 477 H714"/><path d="M706 471 L714 477 L706 483"/>
+  <path d="M988 477 H1042"/><path d="M1034 471 L1042 477 L1034 483"/>
+  <!-- preview back to design (fix loop) -->
+  <path d="M526 396 V376 H236 V396" stroke-dasharray="4 5" stroke="#c9701a"/><path d="M230 388 L236 396 L242 388" stroke="#c9701a"/>
+  <!-- build -> detail -->
+  <path d="M854 558 V582 H189 V626" /><path d="M183 618 L189 626 L195 618"/>
+  <path d="M854 582 H469 V626" /><path d="M463 618 L469 626 L475 618"/>
+  <path d="M854 582 H749 V626" /><path d="M743 618 L749 626 L755 618"/>
+  <path d="M854 582 H1029 V626" /><path d="M1023 618 L1029 626 L1035 618"/>
+  <!-- check -> outputs -->
+  <path d="M1316 477 H1352"/><path d="M1344 471 L1352 477 L1344 483"/>
+</svg>
+<div style="position:absolute;left:1186px;top:520px;font:500 12px 'JetBrains Mono';color:var(--or);display:none">fix and re-preview</div>
+<div style="position:absolute;left:300px;top:366px;font:500 12px 'JetBrains Mono';color:var(--or);background:var(--paper);padding:0 6px">fix, then preview again</div>
+
+<!-- output phones -->
+<div class="phone" style="left:1364px;top:178px;width:180px;height:320px;border-radius:12px"><img src="img/phone_en.png"></div>
+<div class="cap" style="left:1364px;top:508px;width:190px"><b>reel_en_subs-es.mp4</b><br>English voice, Spanish subtitles</div>
+<div class="phone" style="left:1364px;top:580px;width:180px;height:320px;border-radius:12px;display:none"></div>
+
+<div class="rule" style="top:812px;display:none"></div><div class="rule" style="top:806px"></div>
+<div class="cap" style="left:64px;top:836px;width:1100px;font-size:14px">
+<b>Output</b> per target in reel.json: <b>reel_&lt;voice&gt;_subs-&lt;subtitles&gt;.mp4</b> and <b>.srt</b>. A second language is one more entry in <b>targets</b>; the visuals are the same page with different strings.<br>
+<b>Services</b> ElevenLabs (voice, music) · Chrome and ffmpeg run locally · nothing is uploaded or posted for you.</div>
+</body></html>

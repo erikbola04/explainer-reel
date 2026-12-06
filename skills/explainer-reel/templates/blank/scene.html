@@ -1,0 +1,79 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="_kit/style.css">
+</head>
+<body>
+<div id="stage">
+  <div class="progress"><i></i></div>
+  <div class="eyebrow"></div>
+  <div class="sublabel"></div>
+
+  <!-- Five reusable scene archetypes: hook / concept / compare / steps / end.
+       Change the text in reel.json "strings", swap the figures (assets/figures/README.md), add or drop scenes freely
+       (every scene id here must exist in reel.json "scenes" and vice versa). -->
+
+  <!-- 1. HOOK: the question, big, under a lamp -->
+  <section class="scene" data-scene="hook">
+    <svg width="1080" height="1300" viewBox="0 0 1080 1300" style="position:absolute;left:0;top:0">
+      <defs><linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2a33a" stop-opacity=".55"/><stop offset="1" stop-color="#f2a33a" stop-opacity="0"/></linearGradient></defs>
+      <polygon points="800,118 470,1000 1080,1000" fill="url(#cone)"/>
+      <line x1="800" y1="0" x2="800" y2="96" stroke="#b9ad9c" stroke-width="4"/>
+      <polygon points="748,150 852,150 830,100 770,100" fill="#f2a33a"/><ellipse cx="800" cy="152" rx="52" ry="9" fill="#ffd9a0"/>
+    </svg>
+    <div style="position:absolute;left:81px;top:520px;width:900px">
+      <div class="display" data-at="0.1" data-t="h1"></div>
+      <div class="display" data-at="0.5" style="color:var(--orange)" data-t="h2"></div>
+      <div class="display" data-at="0.9" data-t="h3"></div>
+    </div>
+  </section>
+
+  <!-- 2. CONCEPT: one isometric figure + one headline and one sentence -->
+  <section class="scene" data-scene="concept">
+    <img class="fig" data-at="0.2" data-fx="pop" src="_kit/figures/iso_search.svg" style="left:60px;top:380px;width:400px">
+    <div style="position:absolute;left:500px;top:430px;width:500px">
+      <div class="title2" data-at="0.5" style="font-size:72px" data-t="c_title"></div>
+      <div class="lede" data-at="1.1" style="margin-top:28px" data-t="c_sub"></div>
+    </div>
+  </section>
+
+  <!-- 3. COMPARE: bad card vs good card, one figure each -->
+  <section class="scene" data-scene="compare">
+    <div class="card" data-at="0.2" style="position:absolute;left:81px;top:330px;width:918px;height:380px;padding:36px 44px">
+      <span class="pill" style="background:var(--red);color:#fff" data-t="bad"></span>
+      <div class="lede" style="margin-top:22px;width:470px" data-t="bad_t"></div>
+      <img src="_kit/figures/scatter_grey.svg" style="position:absolute;right:20px;top:30px;width:440px">
+    </div>
+    <div class="card" data-at="1.4" style="position:absolute;left:81px;top:750px;width:918px;height:380px;padding:36px 44px;border-color:var(--teal)">
+      <span class="pill" style="background:var(--teal);color:#0c2a25" data-t="good"></span>
+      <div class="lede" style="margin-top:22px;width:470px" data-t="good_t"></div>
+      <img src="_kit/figures/scatter_cluster.svg" style="position:absolute;right:20px;top:30px;width:440px">
+    </div>
+  </section>
+
+  <!-- 4. STEPS: three numbered rows -->
+  <section class="scene" data-scene="steps">
+    <div class="card row" data-at="0.2" style="margin:0;position:absolute;left:81px;top:380px;width:918px;height:150px"><span class="chip" style="color:#0c2a25;font-size:38px;padding:8px 26px">1</span><b data-t="s1"></b></div>
+    <div class="card row" data-at="1.0" style="margin:0;position:absolute;left:81px;top:570px;width:918px;height:150px"><span class="chip" style="color:#0c2a25;font-size:38px;padding:8px 26px">2</span><b data-t="s2"></b></div>
+    <div class="card row" data-at="1.8" style="margin:0;position:absolute;left:81px;top:760px;width:918px;height:150px"><span class="chip" style="color:#0c2a25;font-size:38px;padding:8px 26px">3</span><b data-t="s3"></b></div>
+  </section>
+
+  <!-- 5. END CARD: answer, description, call to action -->
+  <section class="scene" data-scene="end">
+    <svg width="1080" height="1300" viewBox="0 0 1080 1300" style="position:absolute;left:0;top:0">
+      <polygon points="800,118 470,1000 1080,1000" fill="url(#cone)"/>
+      <line x1="800" y1="0" x2="800" y2="96" stroke="#b9ad9c" stroke-width="4"/>
+      <polygon points="748,150 852,150 830,100 770,100" fill="#f2a33a"/><ellipse cx="800" cy="152" rx="52" ry="9" fill="#ffd9a0"/>
+    </svg>
+    <div style="position:absolute;left:81px;top:470px;width:900px">
+      <div class="display" data-at="0.15" data-t="e1"></div>
+      <div class="display" data-at="0.4" style="color:var(--orange)" data-t="e2"></div>
+    </div>
+    <div class="lede" data-at="0.9" style="position:absolute;left:81px;top:780px;width:860px" data-t="esub"></div>
+    <div class="pill" data-at="1.6" data-fx="pop" style="position:absolute;left:81px;top:1000px;font-size:46px;padding:16px 44px" data-t="cta"></div>
+  </section>
+
+  <script src="_kit/runtime.js"></script>
+</body>
+</html>

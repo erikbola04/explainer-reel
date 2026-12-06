@@ -1,0 +1,53 @@
+{
+  "title": "What's an embedding doing in a bar? (demo)",
+  "fps": 30,
+  "duration": 17.2,
+
+  "header": { "es": "Embeddings en hostelería", "en": "Embeddings in hospitality" },
+
+  "voices": {
+    "es": { "id": "ZCh4e9eZSUf41K4cmCEL", "name": "Emilio (Castilian, warm)", "speed": 1.08 },
+    "en": { "id": "cjVigY5qzO86Huf0OWal", "name": "Eric (American, smooth)", "speed": 1.0 }
+  },
+  "music": { "prompt": "Warm lo-fi instrumental with soft felt piano, brushed percussion and upright bass, relaxed evening restaurant mood, slow tempo" },
+  "music_gain": 1.0,
+
+  "targets": [
+    { "lang": "es", "subs": "en" },
+    { "lang": "en", "subs": "es" }
+  ],
+
+  "scenes": [
+    { "id": "intro",  "start": 0.0,  "end": 2.7 },
+    { "id": "case",   "start": 2.7,  "end": 8.4,  "label": { "es": "El caso", "en": "The case" } },
+    { "id": "vector", "start": 8.4,  "end": 12.8, "label": { "es": "La idea: embeddings", "en": "The idea: embeddings" } },
+    { "id": "end",    "start": 12.8, "end": 17.2 }
+  ],
+
+  "narration": [
+    { "start": 0.3,  "end": 2.6,  "text": { "es": "¿Qué pinta un embedding en un bar?", "en": "What's an embedding doing in a bar?" } },
+    { "start": 2.9,  "end": 8.2,  "text": { "es": "Una mesa pide cerveza y bravas, y le pregunta al camarero: ¿qué nos recomiendas?", "en": "A table orders beer and patatas bravas, and asks the waiter: what do you recommend?" } },
+    { "start": 8.6,  "end": 12.5, "text": { "es": "Cada cuenta se convierte en un vector, y las parecidas quedan cerca.", "en": "Every bill becomes a vector, and similar bills end up close together." } },
+    { "start": 12.9, "end": 16.9, "text": { "es": "Recomendaciones en tiempo real. Pruébalo: el enlace está en el post.", "en": "Real-time recommendations. Try it: the link is in the post." } }
+  ],
+
+  "captions": [
+    { "start": 2.9,  "end": 5.0,  "lines": { "es": ["Una mesa pide *cerveza* y", "*bravas*"], "en": ["A table orders *beer* and", "*bravas*"] } },
+    { "start": 5.0,  "end": 8.2,  "lines": { "es": ["«¿Qué nos *recomiendas*?»"], "en": ["“What do you *recommend*?”"] } },
+    { "start": 8.7,  "end": 12.6, "lines": { "es": ["Cada cuenta → *un vector*"], "en": ["Every bill → *a vector*"] } },
+    { "start": 13.0, "end": 16.9, "lines": { "es": ["Recomendaciones", "en *tiempo real*"], "en": ["Real-time", "*recommendations*"] } }
+  ],
+
+  "strings": {
+    "t1":     { "es": "¿Qué pinta un", "en": "What's an" },
+    "t2":     { "es": "embedding", "en": "embedding" },
+    "t3":     { "es": "en un bar?", "en": "doing in a bar?" },
+    "bubble": { "es": "¿Qué nos recomiendas?", "en": "What do you recommend?" },
+    "e1":     { "es": "¿Embeddings en", "en": "Embeddings in" },
+    "e2":     { "es": "hostelería?", "en": "hospitality?" },
+    "esub":   { "es": "Sistema de recomendación de productos para hostelería basado en embeddings", "en": "Product recommendation system for hospitality based on embeddings" },
+    "cta":    { "es": "Pruébalo", "en": "Try it" },
+    "other":  { "es": "otra cuenta", "en": "other bill" },
+    "open":   { "es": "cuenta abierta", "en": "open bill" }
+  }
+}

@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="_kit/style.css">
+</head>
+<body>
+<div id="stage">
+  <!-- chrome (filled by runtime.js from reel.json: header, scene labels, progress) -->
+  <div class="progress"><i></i></div>
+  <div class="eyebrow"></div>
+  <div class="sublabel"></div>
+
+  <!-- ========== scene 1: intro (title on a lamp-lit background) ========== -->
+  <section class="scene" data-scene="intro">
+    <svg width="1080" height="1300" viewBox="0 0 1080 1300" style="position:absolute;left:0;top:0">
+      <defs><linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2a33a" stop-opacity=".55"/><stop offset="1" stop-color="#f2a33a" stop-opacity="0"/></linearGradient></defs>
+      <polygon points="800,118 470,1000 1080,1000" fill="url(#cone)"/>
+      <line x1="800" y1="0" x2="800" y2="96" stroke="#b9ad9c" stroke-width="4"/>
+      <polygon points="748,150 852,150 830,100 770,100" fill="#f2a33a"/><ellipse cx="800" cy="152" rx="52" ry="9" fill="#ffd9a0"/>
+    </svg>
+    <div style="position:absolute;left:81px;top:520px;width:900px">
+      <div class="display" data-at="0.1" data-t="t1"></div>
+      <div class="display" data-at="0.5" style="color:var(--orange)" data-t="t2"></div>
+      <div class="display" data-at="0.9" data-t="t3"></div>
+    </div>
+    <div id="floaters"></div>
+    <div data-at="1.4" data-fx="pop" style="position:absolute;left:150px;top:1060px;width:170px;height:170px;border-radius:50%;background:var(--cream);display:grid;place-items:center"><img src="_kit/figures/beer.svg" width="100"></div>
+    <div data-at="1.7" data-fx="pop" style="position:absolute;left:380px;top:1060px;width:170px;height:170px;border-radius:50%;background:var(--cream);display:grid;place-items:center"><img src="_kit/figures/bravas.svg" width="110"></div>
+  </section>
+
+  <!-- ========== scene 2: the case (table, order, bubble) ========== -->
+  <section class="scene" data-scene="case">
+    <img class="fig" data-at="0.1" data-fx="fade" src="_kit/figures/table_scene.svg" style="left:20px;top:430px;width:1040px">
+    <img class="fig" data-at="0.4" src="_kit/figures/waiter.svg" style="left:790px;top:560px;height:340px">
+    <img class="fig" data-at="0.5" data-fx="pop" src="_kit/figures/beer.svg" style="left:470px;top:690px;width:64px">
+    <img class="fig" data-at="0.8" data-fx="pop" src="_kit/figures/bravas.svg" style="left:560px;top:700px;width:72px">
+    <div class="bubble" data-at="2.4" data-fx="pop" style="left:200px;top:330px" data-t="bubble"></div>
+    <div data-at="2.4" data-fx="pop" style="position:absolute;left:262px;top:418px;width:46px;height:52px;background:var(--cream);clip-path:polygon(0 0,100% 0,20% 100%)"></div>
+  </section>
+
+  <!-- ========== scene 3: the idea (a bill becomes a vector; angle = similarity) ========== -->
+  <section class="scene" data-scene="vector">
+    <img class="fig" data-at="0.2" src="_kit/figures/vector_sparse_grid.svg" style="left:70px;top:480px;width:380px" data-until="1.9">
+    <img class="fig" data-at="0.7" src="_kit/figures/arrow_orange.svg" style="left:470px;top:530px;width:80px" data-until="1.9">
+    <img class="fig" data-at="1.0" src="_kit/figures/vector_funnel_bars.svg" style="left:580px;top:430px;width:420px" data-until="1.9">
+    <div data-at="1.2" data-until="1.9" style="position:absolute;left:580px;top:760px"><span class="chip">TF-IDF</span> <span class="chip">SVD</span></div>
+
+    <svg id="angle" data-at="2.0" data-fx="fade" width="1080" height="900" viewBox="0 0 1080 900" style="position:absolute;left:0;top:300px">
+      <defs>
+        <marker id="hO" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f2a33a"/></marker>
+        <marker id="hT" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5fc2b0"/></marker>
+      </defs>
+      <line x1="100" y1="780" x2="1000" y2="780" stroke="#b9ad9c" stroke-opacity=".35" stroke-width="2"/>
+      <path id="arc" fill="rgba(95,194,176,.18)" stroke="#f4ebdd" stroke-width="3"/>
+      <line id="vOpen" x1="140" y1="780" stroke="#f2a33a" stroke-width="7" stroke-linecap="round" marker-end="url(#hO)"/>
+      <line id="vOther" x1="140" y1="780" stroke="#5fc2b0" stroke-width="7" stroke-linecap="round" marker-end="url(#hT)"/>
+      <text id="theta" font-family="JetBrains Mono" font-size="40" fill="#f4ebdd">θ</text>
+      <text id="lOpen" font-family="DM Sans" font-weight="600" font-size="36" fill="#f2a33a"></text>
+      <text id="lOther" font-family="DM Sans" font-weight="600" font-size="36" fill="#5fc2b0"></text>
+    </svg>
+    <div class="tag" data-at="2.6" data-fx="pop" style="left:290px;top:340px;position:absolute">cos θ = q · d</div>
+  </section>
+
+  <!-- ========== scene 4: end card ========== -->
+  <section class="scene" data-scene="end">
+    <svg width="1080" height="1300" viewBox="0 0 1080 1300" style="position:absolute;left:0;top:0">
+      <polygon points="800,118 470,1000 1080,1000" fill="url(#cone)"/>
+      <line x1="800" y1="0" x2="800" y2="96" stroke="#b9ad9c" stroke-width="4"/>
+      <polygon points="748,150 852,150 830,100 770,100" fill="#f2a33a"/><ellipse cx="800" cy="152" rx="52" ry="9" fill="#ffd9a0"/>
+    </svg>
+    <div style="position:absolute;left:81px;top:470px;width:900px">
+      <div class="display" data-at="0.15" data-t="e1"></div>
+      <div class="display" data-at="0.4" style="color:var(--orange)" data-t="e2"></div>
+    </div>
+    <div class="lede" data-at="0.9" style="position:absolute;left:81px;top:780px;width:860px" data-t="esub"></div>
+    <div data-at="1.3" data-fx="pop" style="position:absolute;left:81px;top:1000px;display:flex;gap:34px">
+      <div style="width:160px;height:160px;border-radius:50%;background:var(--cream);display:grid;place-items:center;border:6px solid var(--orange)"><img src="_kit/figures/paella.svg" width="110"></div>
+      <div style="width:160px;height:160px;border-radius:50%;background:var(--cream);display:grid;place-items:center;border:6px solid var(--orange)"><img src="_kit/figures/arroz_negro.svg" width="110"></div>
+      <div style="width:160px;height:160px;border-radius:50%;background:var(--cream);display:grid;place-items:center;border:6px solid var(--orange)"><img src="_kit/figures/fideua.svg" width="110"></div>
+    </div>
+    <div class="pill" data-at="1.8" data-fx="pop" style="position:absolute;left:81px;top:1215px;font-size:46px;padding:16px 44px" data-t="cta"></div>
+  </section>
+
+  <script src="_kit/runtime.js"></script>
+  <script>
+    // custom animation 1: floating embedding numbers on the intro scene
+    const fl = document.getElementById('floaters');
+    const nums = ['0.21','-0.73','0.05','0.48','-0.12','0.66','0.31'];
+    nums.forEach((n, i) => { const s = document.createElement('span'); s.textContent = n; s.className = 'mono';
+      s.style.cssText = `position:absolute;left:${80 + (i * 137) % 860}px;top:${960 + (i * 61) % 220}px;font-size:30px;color:var(--teal);opacity:0`; fl.appendChild(s); });
+    // custom animation 2: the teal vector sweeps towards the orange one; the angle shrinks = more similar
+    const $ = (id) => document.getElementById(id);
+    const O = [140, 780], LEN = 760, aOpen = 17 * Math.PI / 180;
+    const pt = (a, l) => [O[0] + l * Math.cos(a), O[1] - l * Math.sin(a)];
+    Reel.frame((t) => {
+      const v = Reel.scene('vector'), u = t - v.start;
+      Array.from(fl.children).forEach((s, i) => { const a = Reel.p(t, .3 + i * .12, .9 + i * .12, 'out'), out = Reel.clamp((2.6 - t) / .2);
+        s.style.opacity = .5 * a * out; s.style.transform = `translateY(${Math.sin(t * 1.6 + i) * 10}px)`; });
+      const aOther = (66 - 30 * Reel.p(u, 2.2, 4.0, 'inOut')) * Math.PI / 180;
+      const [ox, oy] = pt(aOpen, LEN), [tx, ty] = pt(aOther, LEN * .8);
+      $('vOpen').setAttribute('x2', ox); $('vOpen').setAttribute('y2', oy);
+      $('vOther').setAttribute('x2', tx); $('vOther').setAttribute('y2', ty);
+      const r = 150, [x1, y1] = pt(aOpen, r), [x2, y2] = pt(aOther, r);
+      $('arc').setAttribute('d', `M${O[0]} ${O[1]} L${x1} ${y1} A${r} ${r} 0 0 0 ${x2} ${y2} Z`);
+      const [thx, thy] = pt((aOpen + aOther) / 2, r + 40); $('theta').setAttribute('x', thx - 12); $('theta').setAttribute('y', thy + 12);
+      $('lOpen').textContent = Reel.t('open'); $('lOpen').setAttribute('x', 800); $('lOpen').setAttribute('y', 640);
+      $('lOther').textContent = Reel.t('other'); $('lOther').setAttribute('x', 560); $('lOther').setAttribute('y', 330);
+    });
+  </script>
+</body>
+</html>

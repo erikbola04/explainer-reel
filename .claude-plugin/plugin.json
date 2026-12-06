@@ -1,0 +1,11 @@
+{
+  "name": "explainer-reel",
+  "version": "0.2.0",
+  "description": "Turn a topic into a vertical 1080x1920 explainer reel: scripted, illustrated, narrated with ElevenLabs, with generated music and subtitles in a second language.",
+  "author": { "name": "erikbola04", "url": "https://github.com/erikbola04" },
+  "homepage": "https://github.com/erikbola04/explainer-reel",
+  "repository": "https://github.com/erikbola04/explainer-reel",
+  "license": "MIT",
+  "keywords": ["video", "reel", "explainer", "elevenlabs", "tts", "subtitles", "linkedin", "multilingual"],
+  "skills": ["./skills/explainer-reel"]
+}
